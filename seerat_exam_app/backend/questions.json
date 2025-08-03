@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "question": "Who was the first person to accept Islam after Prophet Muhammad (peace be upon him)?",
+    "options": ["Abu Bakr Siddiq", "Umar ibn al-Khattab", "Ali ibn Abi Talib", "Uthman ibn Affan"],
+    "correct": "Abu Bakr Siddiq"
+  },
+  {
+    "id": "2",
+    "question": "Which city is known as the city of the Prophet and served as the center of the Islamic state?",
+    "options": ["Mecca", "Medina", "Taif", "Jerusalem"],
+    "correct": "Medina"
+  },
+  {
+    "id": "3",
+    "question": "During which month was the Qur’an first revealed to the Prophet Muhammad (peace be upon him)?",
+    "options": ["Rajab", "Sha’ban", "Ramadan", "Dhul Hijjah"],
+    "correct": "Ramadan"
+  },
+  {
+    "id": "4",
+    "question": "What is the name of the treaty signed between the Muslims of Medina and the Quraysh of Mecca that established a truce?",
+    "options": ["Treaty of Hudaybiyyah", "Treaty of Taif", "Treaty of Aqabah", "Treaty of Medina"],
+    "correct": "Treaty of Hudaybiyyah"
+  },
+  {
+    "id": "5",
+    "question": "Which companion is known as 'The Sword of Allah'?",
+    "options": ["Khalid ibn al-Walid", "Hamza ibn Abdul-Muttalib", "Zubair ibn al-Awwam", "Talha ibn Ubaidullah"],
+    "correct": "Khalid ibn al-Walid"
+  }
+]
